@@ -1,5 +1,5 @@
 from fastapi import FastAPI,HTTPException,Depends,Query,status
-from models import Expense,UserCreate,UserLogin
+from models import Expense,UserCreate
 from database import engine,get_db
 import database_models
 from sqlalchemy.orm import Session
