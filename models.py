@@ -1,4 +1,4 @@
-from pydantic import BaseModel,Field
+from pydantic import BaseModel,Field,EmailStr
 from datetime import date as Date
 
 class Expense(BaseModel):
@@ -11,7 +11,7 @@ class Expense(BaseModel):
 
 class UserCreate(BaseModel):
     username:str
-    email:str
+    email:EmailStr
     password:str = Field(min_length=8)
 
 
